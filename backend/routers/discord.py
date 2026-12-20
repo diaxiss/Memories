@@ -81,27 +81,39 @@ def get_channels(id: str):
 
     channels = cur.execute('''
         SELECT
-            c.id as id,
-            c.name as name,
-            c.topic as topic,
-            c.type as type
+            cat.id AS category_id,
+            cat.name AS name,
+            c.id,
+            c.name,
+            c.topic,
+            c.type
         FROM channels c
+        JOIN categories cat
+            ON c.category_id = cat.id
         WHERE c.server_id = ?
-    ''',
-        [
-            id
-        ]).fetchall()
+        ORDER BY cat.id
+    ''',[id]).fetchall()
 
-    for idx, channel in enumerate(channels):
+    result = {}
 
-        channels[idx] = {
-            'id': channel[0],
-            'name': channel[1],
-            'topic': channel[2],
-            'type': channel[3]
-        }
+    for channel in channels:
 
-    return {'channels': channels}
+        category_id = channel[0]
+
+        if category_id not in result:
+            result[category_id] = {
+                'name': channel[1],
+                'channels': []    
+            }
+        
+        result[category_id]['channels'].append({
+            'id': channel[2],
+            'name': channel[3],
+            'topic': channel[4],
+            'type': channel[5]
+        })
+
+    return {'categories': result}
 
 
 @discordRouter.get('/discord/server/{id}/members')

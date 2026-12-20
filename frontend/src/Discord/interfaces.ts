@@ -35,3 +35,19 @@ export interface Message{
     embeds: Embed[],
     reactions: Reaction[]
 }
+
+export interface Channels{
+    id: string,
+    name: string
+    topic: string
+    type: "text"
+}
+
+export interface Category{
+    name: string,
+    channels: Channels[]
+}
+
+export interface ServerChannels{
+    categories: Record<string,Category>
+}

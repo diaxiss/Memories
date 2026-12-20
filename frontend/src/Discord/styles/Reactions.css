@@ -10,7 +10,7 @@
 .reaction-container{
     display: flex;
     align-items: center;
-    background-color: #27272B;
+    background-color: var(--discord-channel-hover-background);
     color: #9D9EA5;
     padding: 0.1rem 0.2rem;
     border-radius: 0.25rem;
@@ -21,17 +21,17 @@
 }
 
 .reaction-container > p{
-    color: #9D9EA5
+    color: var(--discord-faded-text)
 }
 
 .reaction-container:hover{
-    background-color: #303034;
-    border: 1px solid #3F3F45;
+    background-color: var(--discord-channel-active-background);
+    border: 1px solid var(--discord-faded-text);
     cursor: pointer;
 }
 
 .reaction-container:hover > p{
-    color: #E4E4E6;
+    color: var(--discord-text);
 }
 
 .hidden{

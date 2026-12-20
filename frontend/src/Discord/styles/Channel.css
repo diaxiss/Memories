@@ -44,7 +44,7 @@
 }
 
 .message:hover{
-  background-color: #18181B;
+  background-color: var(--discord-hover-background);
 }
 
 .author{
@@ -65,11 +65,11 @@
 }
 
 .sent-date{
-  color: #767780;
+  color: var(--discord-faded-text);
 }
 
 .message-content{
-  color: #DCDCDF;
+  color: var(--discord-text);
   padding-top: 0.25rem;
   font-size: medium;
   white-space: pre-wrap;

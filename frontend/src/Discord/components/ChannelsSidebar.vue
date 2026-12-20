@@ -1,28 +1,23 @@
 <script setup lang="ts">
-import { useRoute } from 'vue-router';
-
-const route = useRoute()
+import type { ServerChannels } from '../interfaces';
+import Channel from './Channel.vue';
 
 const props = defineProps<{
-    channels: any[],
+    categories: ServerChannels,
     server_id: string
 }>()
 </script>
 
 <template>
     <div class="channels-sidebar">
-        <RouterLink 
-            v-for="channel in channels"
-            class="channel-container"
-            :to="`/discord/server/${props.server_id}/${channel.id}`"
+        <div
+            v-for="(category, category_id) in categories.categories"
+            :key="category_id"
+            class="category-container"
         >
-            <div class="name-container"
-                :class="{selected: route.params.channel_id == channel.id}"
-                :title="`# ${channel.name}`">
-                <p class="channel-icon">{{ channel.type === 'text' ? "#" : ''}}</p>
-                <p class="channel-name">{{ channel.name }}</p>
-            </div>
-        </RouterLink>
+            <p class="category-name">{{ category.name }}</p>
+            <Channel :channels="category.channels" :server_id="props.server_id"/>
+        </div>
     </div>
 </template>
 

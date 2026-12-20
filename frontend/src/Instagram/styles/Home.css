@@ -4,7 +4,7 @@
     gap: 20px;
     flex-direction: column-reverse;
     overflow-y: scroll;
-    background-color: #11111b;
+    background-color: var(--insta-background);
     color: white;
 }
 
@@ -35,7 +35,7 @@ p{
 }
 
 .message-content{
-    background-color: #30304F;
+    background-color: var(--insta-button-background);
     margin: 0 10px;
     padding: 15px 15px;
     border-radius: 20px;
@@ -104,8 +104,8 @@ iframe{
     padding: 0 8px;
     margin: 0 10px;
     font-size: 16px;
-    background-color: #30304F;
-    border: 3px solid #11111b;
+    background-color: var(--insta-button-background);
+    border: 3px solid var(--insta-background);
     border-radius: 20px;
 }
 

@@ -7,8 +7,8 @@
     height: 100vh;
     width: 12rem;
     flex-shrink: 0;
-    border: 1px solid #1E1E20;
-    background-color: #000000;
+    border: 1px solid var(--discord-border);
+    background-color: var(--discord-background);
     cursor: pointer;
 }
 
@@ -22,7 +22,7 @@
 }
 
 .dm:hover{
-    background-color: #121213;
+    background-color: var(--discord-channel-hover-background);
 }
 
 .dm > p{

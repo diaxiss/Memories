@@ -4,7 +4,7 @@ import axios from 'axios';
 import { onMounted, ref } from 'vue';
 import { useRoute } from 'vue-router';
 
-import Channel from '../components/Channel.vue';
+import Channel from '../components/Messages.vue';
 import DirectMessageSideBar from '../components/DirectMessageSideBar.vue';
 import ServerSideBar from '../components/ServerSideBar.vue';
 

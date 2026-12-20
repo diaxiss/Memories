@@ -1,10 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 :root{
-  --text: #cdd6f4;
-  --background: #09090E;
-  --midground: #0E0E15;
-  --foreground: #13131F;
-  --button-hover: #20202E;
+  --snap-text: #cdd6f4;
+  --snap-background: #09090E;
+  --snap-midground: #0E0E15;
+  --snap-foreground: #13131F;
+  --snap-button-hover: #20202E;
+
+  --insta-button-background: #30304F;
+  --insta-background: #11111b;
+
+  --discord-background: #000000;
+  --discord-border: #1E1E20;
+  --discord-hover-background: #18181B;
+  --discord-faded-text: #767780;
+  --discord-text: #DCDCDF;
+  --discord-channel-text: #7A7B83;
+  --discord-channel-active-background: #242426;
+  --discord-channel-hover-background: #121213;
 }
 *{
   margin: 0px;

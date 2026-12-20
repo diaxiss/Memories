@@ -5,17 +5,20 @@ import { useRoute } from 'vue-router';
 
 import ServerSideBar from '../components/ServerSideBar.vue';
 import ChannelsSidebar from '../components/ChannelsSidebar.vue';
-import Channel from '../components/Channel.vue';
+import Channel from '../components/Messages.vue';
 import MemebersSidebar from '../components/MemebersSidebar.vue';
 import TopBar from '../components/TopBar.vue';
+import type { ServerChannels } from '../interfaces.ts';
 
-const channels = ref<any[]>([]);
+const categories = ref<ServerChannels>({'categories': {}});
 const members = ref<any[]>([]);
 const route = useRoute()
 
 async function fetch(){
-    channels.value = (await axios.get(`http://localhost:8000/discord/server/${route.params.server_id}`)).data.channels
+    categories.value = (await axios.get(`http://localhost:8000/discord/server/${route.params.server_id}`)).data
     members.value = (await axios.get(`http://localhost:8000/discord/server/${route.params.server_id}/members`)).data.members
+    console.log(categories.value)
+    console.log({"members": members.value})
 }
 
 watch(() => route.params.server_id, async() => {
@@ -34,13 +37,13 @@ onMounted(async() => {
             <TopBar :channel_name="route.params.channel_id as string" :server_id="route.params.server_id as string"/>
             <div class="list-and-messages">
                 <ChannelsSidebar
-                    v-if="channels.length > 0"
+                    
                     :key="route.params.server_id as string"
-                    :channels="channels"
+                    :categories="categories"
                     :server_id="route.params.server_id as string"
                 />
                 <Channel
-                    v-if="channels.length > 0"
+                    
                     :key="route.params.channel_id as string"
                     :channel="route.params.channel_id as string"
                 />

@@ -3,9 +3,9 @@
     position:absolute;
     bottom: 100%;
     display: flex;
-    background-color: #131416;
+    background-color: var(--discord-channel-hover-background);
     border-radius: 0.25rem;
-    border: 1px solid #242426;
+    border: 1px solid var(--discord-border);
     align-items: center;
     width: fit-content;
     z-index: 9999;

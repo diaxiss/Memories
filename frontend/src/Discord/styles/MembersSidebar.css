@@ -8,7 +8,7 @@
     max-width: 15rem;
     gap: 0.5rem;
     overflow-y: auto;
-    border: 1px solid #1E1E20;
+    border: 1px solid var(--discord-border);
 
 }
 
@@ -22,7 +22,7 @@
 }
 
 .member:hover{
-    background-color: #18181B;
+    background-color: var(--discord-hover-background);
     cursor: pointer;
 }
 

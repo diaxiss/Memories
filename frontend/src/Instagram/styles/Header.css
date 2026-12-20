@@ -12,7 +12,7 @@
 }
 
 .custom-button{
-    background: #30304F;
+    background: var(--insta-button-background);
     border-radius: 5px;
     border: 0;
 }

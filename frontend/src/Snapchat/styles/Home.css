@@ -13,7 +13,7 @@
     min-width: 400px;
     gap: 10px;
     margin: 0 auto;
-    background-color: var(--midground);
+    background-color: var(--snap-midground);
     align-items: center;
     overflow-y: scroll;
     z-index: 2;
@@ -34,7 +34,7 @@
     width: 100%;
     text-align: center;
     margin: 0;
-    color: var(--text);
+    color: var(--snap-text);
 }
 
 img, video, audio{

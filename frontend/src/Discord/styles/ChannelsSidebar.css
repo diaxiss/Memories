@@ -1,4 +1,3 @@
-
 .channels-sidebar{
     height: 100%;
     width: 12rem;
@@ -10,8 +9,14 @@
     padding: 0.25rem;
     overflow-y: auto;
     flex-direction: column;
-    background-color: #000000;
-    border: 1px solid #1E1E20;
+    background-color: var(--discord-background);
+    border: 1px solid var(--discord-border);
+}
+
+.category-container{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
 }
 
 .channel-container{
@@ -37,8 +42,12 @@
     align-items: center;
 }
 
-.name-container p{
-    color: #7A7B83
+.name-container p, .category-name{
+    color: var(--discord-channel-text);
+}
+
+.category-name{
+    font-size: small;
 }
 
 .channel-icon{
@@ -48,24 +57,25 @@
 .channel-name{
     height: 100%;
     width: 100%;
+    font-weight: bold;
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
 }
 
 .router-link-active{
-    background-color: #242426;
-    color: #E2E2E4;
+    background-color: var(--discord-channel-active-background);
+    color: var(--discord-text);
 }
 
 .router-link-active p{
-    color: #E2E2E4;
+    color: var(--discord-text);
 }
 
 .channel-container:hover:not(.router-link-active){
-    background-color: #121213;
+    background-color: var(--discord-channel-hover-background)
 }
 
-.channel-container:hover:not(.router-link-active) p{
-    color: #E4E4E6;
+.channel-container:hover:not(.router-link-active) p, .category-name:hover{
+    color: var(--discord-text);
 }
