@@ -25,8 +25,6 @@ async function sendFilter(){
 
     <div class="header">
 
-        <h1 class="title">Memories</h1>
-
         <button  class="custom-button hamburger" @click="menuOpen = !menuOpen">
         ☰
         </button>

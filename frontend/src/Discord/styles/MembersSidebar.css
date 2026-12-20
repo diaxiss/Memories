@@ -3,9 +3,8 @@
     display: flex;
     flex-direction: column;
     height: 100%;
-    width: 10vw;
-    min-width: 10rem;
-    max-width: 15rem;
+    width: 20%;
+    min-width: 300px;
     gap: 0.5rem;
     overflow-y: auto;
     border: 1px solid var(--discord-border);

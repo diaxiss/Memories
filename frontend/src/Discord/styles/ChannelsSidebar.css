@@ -1,6 +1,7 @@
 .channels-sidebar{
     height: 100%;
-    width: 12rem;
+    width: 15%;
+    min-width: 200px;
     top: 0;
     gap: 0.5px;
     display: flex;
