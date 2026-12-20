@@ -1,0 +1,84 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 10vh;
+    min-height: 100px;
+    width: 100%;
+    color: var(--text);
+    background-color: var(--background);
+    box-shadow: 0px 10px 25px #00000099;
+    z-index: 3;
+    position: relative;
+}
+
+.title{
+    font-size: 48px;
+    margin: 20px;
+    padding: 20px;
+}
+
+.search-form{
+    display: flex;
+    gap: 10px;
+    margin-right: 10px;
+    align-items: center;
+}
+
+.custom-button{
+    font-size: 10px;
+    padding: 10px;
+    height: fit-content;
+    background-color: var(--foreground);
+    color: var(--text);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.1s ease-in;
+}
+
+.custom-button:hover{
+    background-color: var(--button-hover);
+}
+
+.custom-button:active{
+    background-color: var(--foreground);
+}
+
+.date-container{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.hamburger {
+    display: none;
+    margin-right: 10px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .header {
+        position: relative;
+    }
+
+    .hamburger {
+        display: block;
+        margin-left: auto;
+    }
+
+    .search-form {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background-color: var(--background);
+        flex-direction: column;
+        z-index: 100;
+    }
+
+    .search-form.open {
+        display: flex;
+    }
+}

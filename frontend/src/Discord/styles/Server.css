@@ -1,0 +1,10 @@
+.page-container{
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+.list-and-messages {
+    display: flex;
+    height: 100%;
+}

@@ -1,0 +1,18 @@
+.fullscreen-image-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    position: absolute;
+    background-color: #000000AA;
+    z-index: 999;
+    cursor: pointer;
+}
+
+.fullscreen-image{
+    max-height: 80vh;
+    max-width: 80vw;
+    object-fit: contain;
+    cursor: default;
+}

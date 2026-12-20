@@ -1,0 +1,18 @@
+.search-form{
+    display: flex;
+    gap: 10px;
+}
+
+.header{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    background-color: #191925;
+}
+
+.custom-button{
+    background: #30304F;
+    border-radius: 5px;
+    border: 0;
+}

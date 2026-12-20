@@ -1,0 +1,40 @@
+
+.dm-sidebar{
+    position: sticky;
+    overflow-x: hidden;
+    overflow-y: auto;
+    top: 0;
+    height: 100vh;
+    width: 12rem;
+    flex-shrink: 0;
+    border: 1px solid #1E1E20;
+    background-color: #000000;
+    cursor: pointer;
+}
+
+.dm{
+    display: flex;
+    width: calc(100% - 1.5rem);
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    align-items: center;
+    transition: background-color 0.15s;
+}
+
+.dm:hover{
+    background-color: #121213;
+}
+
+.dm > p{
+    min-width: 0;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.user-image{
+    height: 2.5rem;
+    border-radius: 2.5rem;
+    padding: 0.25rem;
+}

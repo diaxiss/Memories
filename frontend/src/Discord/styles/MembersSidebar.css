@@ -1,0 +1,37 @@
+
+.members-sidebar{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 10vw;
+    min-width: 10rem;
+    max-width: 15rem;
+    gap: 0.5rem;
+    overflow-y: auto;
+    border: 1px solid #1E1E20;
+
+}
+
+.member{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.15s;
+}
+
+.member:hover{
+    background-color: #18181B;
+    cursor: pointer;
+}
+
+.member > p{
+    white-space: "none";
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+}
+
+.avatar{
+    height: 2rem;
+}
